@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gift Tracking</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 480px; margin: 30px auto; padding: 20px; background: #f0f2f5; }
+    .card { background: white; border-radius: 16px; padding: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    h1 { color: #1a73e8; font-size: 22px; margin: 0 0 8px 0; }
+    .status { background: #e8f0fe; color: #1a73e8; padding: 6px 14px; border-radius: 20px; font-weight: bold; display: inline-block; margin: 10px 0; }
+    .timeline { margin-top: 28px; border-left: 3px solid #1a73e8; padding-left: 18px; }
+    .event { margin-bottom: 22px; position: relative; }
+    .event::before { content: ""; width: 12px; height: 12px; background: #1a73e8; border-radius: 50%; position: absolute; left: -25px; top: 4px; }
+    .time { color: #666; font-size: 13px; }
+    .location { font-weight: bold; margin: 2px 0; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📦 Gift on the way</h1>
+    <p>Tracking: <strong>GT-4829173</strong></p>
+    <div class="status">In Transit</div>
+    <p>Estimated arrival: <strong>Tomorrow</strong></p>
+
+    <div class="timeline">
+      <div class="event">
+        <div class="time">Today • 3:45 PM</div>
+        <div class="location">Arrived at sorting facility</div>
+        <div>Lagos Hub</div>
+      </div>
+      <div class="event">
+        <div class="time">Today • 10:12 AM</div>
+        <div class="location">Package left origin</div>
+        <div>Sender facility</div>
+      </div>
+      <div class="event">
+        <div class="time">Yesterday • 7:20 PM</div>
+        <div class="location">Order received</div>
+        <div>Warehouse</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
